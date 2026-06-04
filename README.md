@@ -1,6 +1,18 @@
-# IGD Momentum
+# Inexact Gradient Descent with Momentum
 
-MATLAB experiments for derivative-free optimization methods with momentum-style updates. The project compares forward-difference and central-difference gradient estimators on least-squares and Student-loss test problems, with optional additive noise in the objective values.
+MATLAB experiments for the paper [Convergence of First-Order Algorithms with Momentum from the Perspective of an Inexact Gradient Descent Method](https://link.springer.com/article/10.1007/s10957-025-02864-5).
+
+The project compares derivative-free optimization methods with momentum-style updates using forward-difference and central-difference gradient estimators on least-squares and Student-loss test problems, with optional additive noise in the objective values.
+
+## Paper
+
+Pham Duy Khanh, Boris S. Mordukhovich, and Dat Ba Tran, "Convergence of First-Order Algorithms with Momentum from the Perspective of an Inexact Gradient Descent Method," *Journal of Optimization Theory and Applications*, volume 208, article 40, 2026.
+
+- DOI: [10.1007/s10957-025-02864-5](https://doi.org/10.1007/s10957-025-02864-5)
+- Published online: October 25, 2025
+- Springer page: <https://link.springer.com/article/10.1007/s10957-025-02864-5>
+
+The paper introduces an inexact gradient descent method with momentum (IGDm) as a framework for first-order methods with momentum, including inexact proximal point, extragradient, and sharpness-aware minimization methods. The numerical experiments in this repository illustrate the momentum effects for derivative-free optimization under inexact gradient computations.
 
 ## Project Contents
 
@@ -62,3 +74,20 @@ The scripts plot objective value versus number of function evaluations on a loga
 ## Notes
 
 The experiment scripts use `rng('default')` so the random test problems are reproducible across runs with the same MATLAB version.
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{khanh2026momentum,
+  title = {Convergence of First-Order Algorithms with Momentum from the Perspective of an Inexact Gradient Descent Method},
+  author = {Khanh, Pham Duy and Mordukhovich, Boris S. and Tran, Dat Ba},
+  journal = {Journal of Optimization Theory and Applications},
+  volume = {208},
+  article-number = {40},
+  year = {2026},
+  doi = {10.1007/s10957-025-02864-5},
+  url = {https://doi.org/10.1007/s10957-025-02864-5}
+}
+```
